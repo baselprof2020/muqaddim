@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muqaddim"
+version = "0.1.0"
+description = "Turn a small business's offer into a ready-to-post vertical marketing video with Arabic voiceover — no camera, no filming crew, no API key"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Mahmoud El-Beheiry" },
+]
+keywords = [
+    "arabic",
+    "video",
+    "marketing",
+    "small-business",
+    "text-to-speech",
+    "voiceover",
+    "reels",
+    "tiktok",
+    "ffmpeg",
+    "pillow",
+    "rtl",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Arabic",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Text Processing :: Linguistic",
+    "Typing :: Typed",
+]
+dependencies = [
+    "Pillow>=9.0",
+    "arabic-reshaper>=3.0",
+    "python-bidi>=0.4",
+    "edge-tts>=6.1",
+    "gTTS>=2.5",
+    "imageio-ffmpeg>=0.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/baselprof2020/muqaddim"
+Repository = "https://github.com/baselprof2020/muqaddim"
+Issues = "https://github.com/baselprof2020/muqaddim/issues"
+Changelog = "https://github.com/baselprof2020/muqaddim/blob/main/CHANGELOG.md"
+
+[project.scripts]
+muqaddim = "muqaddim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+muqaddim = ["py.typed", "assets/*.ttf", "assets/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
