@@ -38,6 +38,8 @@ You get a vertical 1080×1920 MP4 (~30 seconds, H.264/AAC) with four
 scenes — hook → offer → details → call to action — ready for Facebook
 Reels, TikTok, or WhatsApp.
 
+If muqaddim saves you time, consider giving it a ⭐ on GitHub.
+
 As a library:
 
 ```python
